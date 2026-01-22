@@ -10,7 +10,6 @@ buttons.forEach(btn => {
   btn.addEventListener("click", () => {
     const value = btn.textContent;
 
-    // AC
     if (value === "AC") {
       firstNumber = "";
       secondNumber = "";
@@ -20,7 +19,6 @@ buttons.forEach(btn => {
       return;
     }
 
-    // +/- 
     if (value === "+/-") {
       if (!isSecond) {
         firstNumber = (-Number(firstNumber)).toString();
@@ -32,7 +30,6 @@ buttons.forEach(btn => {
       return;
     }
 
-    // %
     if (value === "%") {
       if (!isSecond) {
         firstNumber = (Number(firstNumber) / 100).toString();
@@ -51,7 +48,6 @@ buttons.forEach(btn => {
       return;
     }
 
-    // =
     if (value === "=") {
       let result = 0;
 
@@ -71,7 +67,6 @@ buttons.forEach(btn => {
       return;
     }
 
-    // Angka & titik
     if (!isSecond) {
       firstNumber += value;
       display.textContent = firstNumber;
@@ -81,3 +76,4 @@ buttons.forEach(btn => {
     }
   });
 });
+
